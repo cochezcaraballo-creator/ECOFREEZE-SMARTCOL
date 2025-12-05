@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoFreeze Smart – Nevera Solar para Vendedores Ambulantes</title>
+
+  <!-- Descripción -->
+  <meta name="description" content="EcoFreeze Smart es una nevera portátil solar diseñada para vendedores ambulantes de jugos y frutas en Cartagena. Reduce el gasto en hielo, mejora la conservación de los productos y utiliza energía limpia.">
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+
+<body class="bg-slate-950 text-slate-100">
+
+  <!-- TOP BAR -->
+  <div class="bg-gradient-to-r from-emerald-500 via-lime-500 to-amber-400 text-slate-900 text-xs md:text-sm">
+    <div class="max-w-6xl mx-auto px-4 py-2 flex flex-col md:flex-row items-center justify-between gap-2">
+      <p class="font-semibold flex items-center gap-2 text-center md:text-left">
+        <span class="inline-flex h-5 w-5 items-center justify-center rounded-full bg-white/70 text-xs">🌡️</span>
+        Cartagena supera en promedio los <span class="font-bold">30&nbsp;°C</span>: mantener frescos jugos y frutas es un reto diario.
+      </p>
+      <p class="flex items-center gap-2 text-center md:text-left">
+        <span class="inline-flex h-5 w-5 items-center justify-center rounded-full bg-white/70 text-xs">🧊</span>
+        Vendedores gastan entre <span class="font-bold">$13.000 y $18.000</span> diarios en hielo.
+      </p>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="bg-slate-950/90 border-b border-white/10 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="rounded-2xl bg-gradient-to-br from-emerald-500 via-teal-500 to-sky-500 w-11 h-11 flex items-center justify-center text-white font-extrabold shadow-lg shadow-emerald-500/40">
+          E
+        </div>
+        <div>
+          <h1 class="font-bold text-lg text-white">EcoFreeze Smart</h1>
+          <p class="text-xs text-slate-300">Nevera portátil solar para jugos y frutas</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-200">
+        <a href="#problema" class="hover:text-emerald-400 transition">Problema</a>
+        <a href="#features" class="hover:text-emerald-400 transition">Producto</a>
+        <a href="#galeria" class="hover:text-emerald-400 transition">Imágenes</a>
+        <a href="#ahorro" class="hover:text-emerald-400 transition">Ahorro</a>
+        <a href="#financiacion" class="hover:text-emerald-400 transition">Financiación</a>
+      </nav>
+
+      <a href="#comprar" class="hidden md:inline-flex px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-400 text-sm font-semibold text-slate-900 shadow-lg shadow-emerald-500/40 transition">
+        Ver propuesta
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_#22c55e33,_transparent_60%),radial-gradient(circle_at_bottom,_#0ea5e933,_transparent_60%)]"></div>
+
+    <div class="relative max-w-6xl mx-auto px-4 py-14 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+      <!-- Texto -->
+      <div>
+        <span class="inline-flex items-center gap-2 rounded-full bg-emerald-500/10 border border-emerald-500/40 px-3 py-1 text-xs font-medium text-emerald-300">
+          <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          Plan de negocio • Universidad de Cartagena
+        </span>
+
+        <h2 class="mt-4 text-4xl md:text-5xl font-extrabold leading-tight text-white">
+          Una nevera solar para vender más
+          <span class="bg-gradient-to-r from-emerald-400 to-lime-300 bg-clip-text text-transparent">
+            sin gastar en hielo.
+          </span>
+        </h2>
+
+        <p class="mt-4 text-slate-300 text-base md:text-lg">
+          EcoFreeze Smart es una nevera portátil con sistema de refrigeración alimentado por energía solar,
+          pensada para vendedores ambulantes de jugos y frutas en Cartagena. Conserva mejor los productos,
+          reduce pérdidas y disminuye el gasto diario en hielo.
+        </p>
+
+        <div class="mt-6 flex flex-wrap items-center gap-4">
+          <a href="#comprar" class="px-6 py-3 bg-emerald-500 hover:bg-emerald-400 text-slate-900 rounded-xl font-semibold shadow-lg shadow-emerald-500/50 transition">
+            Ver detalles económicos
+          </a>
+          <a href="#features" class="px-6 py-3 bg-slate-900/50 border border-slate-600 text-slate-100 rounded-xl font-semibold hover:border-emerald-400 hover:text-emerald-300 transition">
+            Conocer el producto
+          </a>
+        </div>
+
+        <!-- Datos clave -->
+        <div class="mt-6 grid grid-cols-3 gap-3 text-xs md:text-sm text-slate-300">
+          <div class="bg-slate-900/50 border border-slate-700 rounded-xl p-3">
+            <p class="text-slate-400 text-[11px]">Vendedores encuestados</p>
+            <p class="text-lg font-bold text-emerald-400">30</p>
+            <p class="text-[11px] text-slate-500 mt-1">Muestra en zonas turísticas de Cartagena.</p>
+          </div>
+          <div class="bg-slate-900/50 border border-slate-700 rounded-xl p-3">
+            <p class="text-slate-400 text-[11px]">Gasto mensual en hielo</p>
+            <p class="text-lg font-bold text-emerald-400">$390.000</p>
+            <p class="text-[11px] text-slate-500 mt-1">Promedio estimado por vendedor.</p>
+          </div>
+          <div class="bg-slate-900/50 border border-slate-700 rounded-xl p-3">
+            <p class="text-slate-400 text-[11px]">Áreas de trabajo</p>
+            <p class="text-lg font-bold text-emerald-400">4 zonas</p>
+            <p class="text-[11px] text-slate-500 mt-1">Bocagrande, Centro, La Boquilla y Bazurto.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Imagen / tarjeta -->
+      <div class="bg-slate-900/60 border border-slate-700 rounded-3xl shadow-2xl shadow-emerald-500/15 p-4 md:p-5">
+        <div class="relative overflow-hidden rounded-2xl">
+          <img 
+            src="https://i.postimg.cc/NFB72gt9/Whats_App_Image_2025_12_02_at_10_35_11_PM.jpg" 
+            class="w-full h-80 md:h-96 object-cover"
+            alt="EcoFreeze Smart - Nevera solar portátil"
+          >
+          <div class="absolute top-3 left-3 rounded-full bg-black/60 backdrop-blur px-3 py-1 text-xs text-white flex items-center gap-2">
+            <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Prototipo de nevera portátil solar
+          </div>
+          <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 to-transparent px-4 pb-4 pt-10 flex justify-between text-xs text-slate-100">
+            <div>
+              <p class="text-[11px] text-slate-300">Uso previsto</p>
+              <p class="font-semibold">Venta de jugos y frutas en vía pública</p>
+            </div>
+            <div class="text-right">
+              <p class="text-[11px] text-slate-300">Capacidad</p>
+              <p class="font-semibold">24 litros</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 mt-4 text-xs text-slate-200">
+          <div class="bg-slate-900/70 border border-slate-700 rounded-xl p-3">
+            <p class="text-slate-400 text-[11px]">Fuente de energía</p>
+            <p class="font-semibold">Panel solar 100&nbsp;W</p>
+            <p class="text-[11px] text-slate-500 mt-1">Basado en el diseño planteado en el plan de negocio.</p>
+          </div>
+          <div class="bg-slate-900/70 border border-slate-700 rounded-xl p-3">
+            <p class="text-slate-400 text-[11px]">Refrigeración</p>
+            <p class="font-semibold">Sistema termoeléctrico (Peltier)</p>
+            <p class="text-[11px] text-slate-500 mt-1">Sin compresor ni gases refrigerantes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA DE IMÁGENES DEL PROTOTIPO -->
+  <section id="galeria" class="bg-slate-950 border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 py-10 md:py-12">
+      <h3 class="text-2xl md:text-3xl font-bold text-white text-center">Galería del prototipo EcoFreeze Smart</h3>
+      <p class="mt-2 text-slate-300 text-sm md:text-base text-center max-w-2xl mx-auto">
+        Aquí puedes visualizar diferentes ángulos, detalles y pruebas del prototipo de la nevera solar.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-8">
+        <!-- Imagen 1 -->
+        <div class="bg-slate-900/80 border border-slate-700 rounded-2xl overflow-hidden shadow-lg">
+          <img 
+            src="https://i.postimg.cc/Hnd48pms/Whats_App_Image_2025_12_02_at_10_37_10_PM.jpg"
+            alt="Imagen 1 del prototipo"
+            class="w-full h-44 object-cover"
+          >
+          <div class="p-3 text-xs text-slate-200">
+            <p class="font-semibold">Vista 1 del prototipo</p>
+            <p class="mt-1 text-slate-400"></p>
+          </div>
+        </div>
+
+        <!-- Imagen 2 -->
+        <div class="bg-slate-900/80 border border-slate-700 rounded-2xl overflow-hidden shadow-lg">
+          <img 
+            src="https://i.postimg.cc/NFB72gty/Whats_App_Image_2025_12_02_at_10_19_08_PM.jpg"
+            alt="Imagen 2 del prototipo"
+            class="w-full h-44 object-cover"
+          >
+          <div class="p-3 text-xs text-slate-200">
+            <p class="font-semibold">Vista 2 del prototipo</p>
+            <p class="mt-1 text-slate-400"></p>
+          </div>
+        </div>
+
+        <!-- Imagen 3 -->
+        <div class="bg-slate-900/80 border border-slate-700 rounded-2xl overflow-hidden shadow-lg">
+          <img 
+            src="https://i.postimg.cc/0jPdK8vz/Whats_App_Image_2025_12_02_at_10_33_51_PM.jpg"
+            alt="Imagen 3 del prototipo"
+            class="w-full h-44 object-cover"
+          >
+          <div class="p-3 text-xs text-slate-200">
+            <p class="font-semibold">Vista 3 del prototipo</p>
+            <p class="mt-1 text-slate-400"></p>
+          </div>
+        </div>
+      </div>
+
+      <p class="mt-4 text-[11px] text-slate-500 text-center">
+        (Puedes agregar más imágenes del prototipo en esta galería si lo necesitas).
+      </p>
+    </div>
+  </section>
+
+  <!-- PROBLEMA Y OBJETIVOS -->
+  <section id="problema" class="bg-slate-950 border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 py-12 md:py-16 grid md:grid-cols-2 gap-10">
+      <div>
+        <h3 class="text-2xl md:text-3xl font-bold text-white">Problema que resuelve</h3>
+        <p class="mt-3 text-slate-300 text-sm md:text-base">
+          La venta ambulante de jugos y frutas en Cartagena depende casi totalmente del hielo
+          para conservar los productos en medio de temperaturas que superan los 30&nbsp;°C.
+          Esto genera:
+        </p>
+        <ul class="mt-4 text-slate-300 text-sm space-y-1.5">
+          <li>• Gasto diario entre $13.000 y $18.000 en hielo.</li>
+          <li>• Pérdida de producto cuando el hielo se derrite antes de terminar la jornada.</li>
+          <li>• Menor calidad sensorial del jugo (sabor, olor, color, temperatura).</li>
+          <li>• Reducción directa de la rentabilidad del vendedor.</li>
+        </ul>
+        <p class="mt-4 text-slate-300 text-sm">
+          Pregunta problema: <br>
+          <span class="italic text-slate-200">
+            ¿Cómo garantizar la refrigeración continua de los productos sin depender del hielo
+            ni de infraestructura eléctrica, reduciendo costos y mejorando la rentabilidad?
+          </span>
+        </p>
+      </div>
+
+      <!-- Columna vacía por ahora (puedes usarla para un gráfico o imagen explicativa) -->
+      <div class="bg-slate-900/60 border border-slate-700 rounded-2xl p-5 text-sm text-slate-300">
+        <h4 class="font-semibold text-white mb-2">Impacto del problema</h4>
+        <p class="text-xs md:text-sm">
+          El alto gasto en hielo y la pérdida de producto afectan directamente los ingresos diarios
+          del vendedor, limitando su posibilidad de ahorro, inversión y mejora de sus condiciones de trabajo.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARACTERÍSTICAS / PRODUCTO -->
+  <section id="features" class="bg-slate-950 border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 py-12 md:py-16">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <h3 class="text-2xl md:text-3xl font-bold text-white">EcoFreeze Smart: producto propuesto</h3>
+          <p class="mt-2 text-slate-300 text-sm md:text-base max-w-xl">
+            Nevera portátil inteligente de 24&nbsp;litros, con sistema de refrigeración termoeléctrica
+            alimentado por energía solar fotovoltaica. Diseñada para ofrecer eficiencia, movilidad y durabilidad
+            en jornadas largas de trabajo.
+          </p>
+        </div>
+        <div class="bg-emerald-500/10 border border-emerald-500/40 rounded-2xl px-4 py-3 text-xs text-emerald-200 max-w-xs">
+          <p class="font-semibold text-emerald-300">
+            Enfoque del producto
+          </p>
+          <p class="mt-1">
+            Refrigeración autónoma que elimina la compra diaria de hielo, mejora la calidad del producto y
+            apoya la estabilidad económica del vendedor ambulante.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-8 text-sm">
+        <!-- Especificaciones -->
+        <div class="bg-slate-900/80 border border-slate-700 rounded-2xl p-5">
+          <h4 class="font-semibold text-white mb-3">Especificaciones técnicas</h4>
+          <ul class="mt-2 text-slate-300 space-y-1.5 text-xs">
+            <li>• Capacidad interna: 24&nbsp;L.</li>
+            <li>• Panel solar portátil de 100&nbsp;W para alimentación continua.</li>
+            <li>• Batería recargable LiFePO₄ de 12&nbsp;V.</li>
+            <li>• Sistema de refrigeración por módulos Peltier.</li>
+            <li>• Aislamiento térmico de poliuretano expandido de alta densidad.</li>
+            <li>• Ruedas y manijas ergonómicas para facilitar el transporte.</li>
+            <li>• Carcasa resistente a golpes, humedad y ambiente salino.</li>
+          </ul>
+        </div>
+
+        <!-- Materiales / Insumos -->
+        <div class="bg-slate-900/80 border border-slate-700 rounded-2xl p-5">
+          <h4 class="font-semibold text-white mb-3">Materiales e insumos clave</h4>
+          <ul class="mt-2 text-slate-300 space-y-1.5 text-xs">
+            <li>• Polipropileno de alta resistencia como material principal de la nevera.</li>
+            <li>• Aislante térmico interno en poliuretano expandido.</li>
+            <li>• Tapa reforzada con bisagras para un cierre seguro.</li>
+            <li>• Asas laterales y manija tipo carrito para movilidad.</li>
+            <li>• Ruedas traseras de caucho adaptadas a superficies irregulares.</li>
+            <li>• Etiqueta frontal EcoFreeze Smart con colores verde (ecología) y azul (frescura).</li>
+            <li>• Manual de uso y cuidados en lenguaje claro y práctico.</li>
+          </ul>
+        </div>
+
+        <!-- Beneficios -->
+        <div class="bg-slate-900/80 border border-slate-700 rounded-2xl p-5">
+          <h4 class="font-semibold text-white mb-3">Beneficios para el vendedor</h4>
+          <ul class="mt-2 text-slate-300 space-y-1.5 text-xs">
+            <li>• Reducción del gasto en hielo y de las pérdidas por deterioro del producto.</li>
+            <li>• Conservación de frescura, sabor y temperatura durante toda la jornada.</li>
+            <li>• Mayor comodidad en el transporte y montaje del puesto.</li>
+            <li>• Mejora en la presentación e higiene de jugos y frutas.</li>
+            <li>• Alineación con prácticas sostenibles y uso de energía limpia.</li>
+            <li>• Mayor percepción de valor por parte de turistas y clientes locales.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AHORRO Y VIABILIDAD -->
+  <section id="ahorro" class="bg-slate-950 border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 py-12 md:py-16 grid md:grid-cols-2 gap-10 items-start">
+      <div>
+        <h3 class="text-2xl md:text-3xl font-bold text-white">Ahorro y recuperación de la inversión</h3>
+        <p class="mt-3 text-slate-300 text-sm md:text-base">
+          El uso de hielo representa un gasto mensual aproximado de 
+          <span class="font-semibold">$390.000&nbsp;COP</span> por vendedor. Al sustituir el hielo por EcoFreeze Smart,
+          este costo se reduce de forma importante.
+        </p>
+
+        <div class="mt-6 bg-slate-900/80 border border-slate-700 rounded-2xl p-4 text-xs text-slate-200">
+          <p class="font-semibold text-emerald-300 mb-2">Ejemplo de cálculo</p>
+          <ul class="space-y-1.5">
+            <li>• Gasto diario en hielo: entre $13.000 y $18.000&nbsp;COP.</li>
+            <li>• Gasto mensual aproximado en hielo: $390.000&nbsp;COP.</li>
+            <li>• Precio sugerido de venta de EcoFreeze Smart: $1.690.000&nbsp;COP.</li>
+          </ul>
+          <p class="mt-3 text-slate-300">
+            Si el vendedor deja de comprar hielo, el tiempo estimado para recuperar la inversión
+            es de aproximadamente <span class="font-semibold">4 a 5 meses</span>, sin necesidad de aumentar las horas de trabajo
+            ni el volumen de ventas.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-slate-900/80 border border-slate-700 rounded-2xl p-5 text-xs text-slate-200">
+        <h4 class="font-semibold text-white mb-3">Viabilidad financiera del proyecto</h4>
+        <ul class="space-y-2 text-slate-300">
+          <li>• Costo total unitario estimado: <strong>$1.375.000&nbsp;COP</strong>.</li>
+          <li>• Precio de venta: <strong>$1.690.000&nbsp;COP</strong>.</li>
+          <li>• Utilidad por unidad: <strong>$315.000&nbsp;COP</strong>.</li>
+          <li>• Costos fijos mensuales proyectados: <strong>$1.500.000&nbsp;COP</strong>.</li>
+          <li>• Punto de equilibrio: venta aproximada de <strong>5 neveras al mes</strong>.</li>
+        </ul>
+        <p class="mt-3 text-slate-400">
+          A partir de este nivel, las ventas adicionales representan ganancia neta para el emprendimiento
+          que fabrica y comercializa EcoFreeze Smart.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPRA Y FINANCIACIÓN -->
+  <section id="comprar" class="bg-slate-950 border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 py-12 md:py-16 grid md:grid-cols-2 gap-10 items-start">
+      <!-- Compra -->
+      <div class="bg-slate-900/80 border border-slate-700 rounded-2xl p-6">
+        <h3 class="text-2xl font-bold text-white">Propuesta económica</h3>
+        <p class="mt-2 text-slate-300 text-sm md:text-base">
+          Precio sugerido de venta para el kit completo (nevera, panel solar, batería y sistema de refrigeración):
+        </p>
+        <p class="mt-4 text-3xl font-extrabold text-emerald-400">
+          $1.690.000 <span class="text-base font-semibold">COP</span>
+        </p>
+        <p class="text-[11px] text-slate-400 mt-1">
+          Valor calculado a partir de la estructura de costos y del margen unitario estimado.
+        </p>
+
+        <ul class="mt-6 text-xs text-slate-300 space-y-1.5">
+          <li>• Incluye capacitación básica y manual de uso.</li>
+          <li>• Pensado para recuperarse en 4–5 meses de operación, según el ahorro en hielo.</li>
+          <li>• Ideal para vendedores individuales y asociaciones de vendedores.</li>
+        </ul>
+      </div>
+
+      <!-- Financiación -->
+      <div id="financiacion" class="bg-slate-900/80 border border-slate-700 rounded-2xl p-6 text-xs text-slate-200">
+        <h3 class="text-xl font-bold text-white">Ejemplo de financiación</h3>
+        <p class="mt-2 text-slate-300 text-sm">
+          Para facilitar la adopción, se propone un modelo de financiación flexible
+          acorde con el flujo de caja del vendedor informal.
+        </p>
+
+        <div class="mt-4 overflow-hidden rounded-xl border border-slate-700">
+          <table class="w-full">
+            <thead class="bg-slate-800 text-slate-100">
+              <tr>
+                <th class="py-2 px-3 text-left">Plan</th>
+                <th class="py-2 px-3 text-left">Cuotas</th>
+                <th class="py-2 px-3 text-left">Valor aproximado</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800 bg-slate-900/60">
+              <tr>
+                <td class="py-2 px-3">Pago único</td>
+                <td class="py-2 px-3">1 cuota</td>
+                <td class="py-2 px-3">$1.690.000&nbsp;COP</td>
+              </tr>
+              <tr>
+                <td class="py-2 px-3">Plan semanal</td>
+                <td class="py-2 px-3">6 meses (24 semanas)</td>
+                <td class="py-2 px-3">$65.000&nbsp;COP por semana</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="mt-3 text-[11px] text-slate-400">
+          Los valores son un ejemplo tomado del plan de negocio y pueden ajustarse según acuerdos,
+          subsidios o apoyos de programas de emprendimiento.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO / DEMO (SIMULADO) -->
+  <section class="bg-slate-950 border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 py-12 md:py-16 grid md:grid-cols-2 gap-10 items-start">
+      <div>
+        <h3 class="text-2xl md:text-3xl font-bold text-white">Interés en pruebas y demostraciones</h3>
+        <p class="mt-3 text-slate-300 text-sm md:text-base">
+          Una de las recomendaciones del proyecto es realizar demostraciones en vivo en playas, plazas de mercado
+          y zonas turísticas, para que los vendedores observen el desempeño real de la nevera solar.
+        </p>
+
+        <ul class="mt-5 text-xs text-slate-300 space-y-1.5">
+          <li>• Demostraciones en Bocagrande, Centro Histórico, La Boquilla y Bazurto.</li>
+          <li>• Capacitación breve sobre uso, cuidado y mantenimiento.</li>
+          <li>• Articulación con asociaciones de vendedores ambulantes y programas de fortalecimiento.</li>
+        </ul>
+      </div>
+
+      <div class="bg-slate-900/80 border border-slate-700 rounded-2xl p-5">
+        <form class="space-y-4 text-xs text-slate-200">
+          <div>
+            <label class="block mb-1 text-slate-300">Nombre completo</label>
+            <input
+              type="text"
+              class="w-full rounded-lg bg-slate-900 border border-slate-700 px-3 py-2 focus:outline-none focus:border-emerald-400"
+              placeholder="Ej: Samuel Cochez"
+            />
+          </div>
+          <div>
+            <label class="block mb-1 text-slate-300">Zona donde realiza sus ventas</label>
+            <input
+              type="text"
+              class="w-full rounded-lg bg-slate-900 border border-slate-700 px-3 py-2 focus:outline-none focus:border-emerald-400"
+              placeholder="Bocagrande, Centro, La Boquilla, Bazurto, etc."
+            />
+          </div>
+          <div>
+            <label class="block mb-1 text-slate-300">Tipo de productos que vende</label>
+            <input
+              type="text"
+              class="w-full rounded-lg bg-slate-900 border border-slate-700 px-3 py-2 focus:outline-none focus:border-emerald-400"
+              placeholder="Jugos, frutas picadas, raspados, etc."
+            />
+          </div>
+          <div>
+            <label class="block mb-1 text-slate-300">Medio de contacto</label>
+            <input
+              type="text"
+              class="w-full rounded-lg bg-slate-900 border border-slate-700 px-3 py-2 focus:outline-none focus:border-emerald-400"
+              placeholder="WhatsApp, teléfono o correo"
+            />
+          </div>
+          <button
+            type="button"
+            class="w-full mt-3 px-4 py-2 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-semibold shadow-md shadow-emerald-500/30 transition"
+          >
+            Enviar solicitud (simulado)
+          </button>
+          <p class="text-[11px] text-slate-500 mt-2">
+            Este formulario es demostrativo. En un proyecto real podría conectarse a un backend,
+            a Google Forms o a un sistema de registro de interesados.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-3">
+      <div>
+        <p class="font-semibold text-slate-100">EcoFreeze Smart</p>
+        <p class="text-slate-500 text-xs">
+          Prototipo de nevera solar portátil • Plan de negocio – Universidad de Cartagena
+        </p>
+      </div>
+      <div class="text-slate-500 text-xs">
+        © 2025 – Sitio de demostración basado en un proyecto académico.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+
